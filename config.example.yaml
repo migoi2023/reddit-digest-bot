@@ -1,0 +1,28 @@
+# Reddit Digest Bot Configuration
+# Copy this file to config.yaml and fill in your credentials.
+
+reddit:
+  client_id: "YOUR_CLIENT_ID"
+  client_secret: "YOUR_CLIENT_SECRET"
+  user_agent: "RedditDigestBot/1.0 (by YOUR_REDDIT_USERNAME)"
+
+# List of subreddits to monitor
+subreddits:
+  - python
+  - programming
+  - rust
+  - ExperiencedDevs
+  - startups
+  - SaaS
+  - artificial
+  - MachineLearning
+
+# Schedule settings
+schedule:
+  interval_hours: 6
+
+# Content filters
+filters:
+  min_score: 50
+  max_posts_per_subreddit: 25
+  max_comments_per_post: 5
